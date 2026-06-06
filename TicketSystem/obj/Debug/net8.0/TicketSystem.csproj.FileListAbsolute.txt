@@ -1,0 +1,14 @@
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\bin\Debug\net8.0\TicketSystem.exe
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\bin\Debug\net8.0\TicketSystem.deps.json
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\bin\Debug\net8.0\TicketSystem.runtimeconfig.json
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\bin\Debug\net8.0\TicketSystem.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\bin\Debug\net8.0\TicketSystem.pdb
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.AssemblyInfoInputs.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.AssemblyInfo.cs
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.csproj.CoreCompileInputs.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\refint\TicketSystem.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.pdb
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\TicketSystem.genruntimeconfig.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\TicketSystem\obj\Debug\net8.0\ref\TicketSystem.dll
